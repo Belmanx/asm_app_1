@@ -1,0 +1,6 @@
+Flask
+flask-login
+psycopg2-binary
+werkzeug
+reportlab
+qrcode
